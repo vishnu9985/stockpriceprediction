@@ -1,0 +1,1 @@
+# GitHub Push Plan for stock-price-prediction\n\n- [ ] 1. git init\n- [ ] 2. git checkout -b blackboxai/initial-push\n- [ ] 3. Copy .gitignore to root\n- [ ] 4. git add .\n- [ ] 5. git commit -m \"Initial commit: Stock Price Prediction app\"\n- [ ] 6. gh repo create stock-price-prediction --public --source=. --remote=origin --push\n- [ ] 7. Verify
